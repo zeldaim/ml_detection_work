@@ -14,3 +14,8 @@ data_old/
 data!/
 # retrain_2026-10-25.sh 기본 출력(원본 대조용 재학습본)
 models/_retrained/
+
+# 로컬 전용: 바로가기, 문서 묶음 zip(docs/ 와 같은 내용), 따로 관리하는 ml_detection 레포 사본
+*.lnk
+/docs.zip
+/ml_detection/
